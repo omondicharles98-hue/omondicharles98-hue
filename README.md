@@ -11,8 +11,8 @@ Building practical tools that solve actual problems. Based in Bondo, Kenya.
 
 ## Current Projects
 - **smp-tracker**: Daily performance tracker with ML-powered coaching
-- **api-dashboard**: Multi-endpoint data dashboard with pandas reports
-- **browser-coach**: Client-side AI coaching tool in JavaScript
+- **smp-ai-coach**: ML model predicting daily steps goals, with GPT-40 coaching messages
+- **pandas-smp-analysis**: Pandas analysis of daily performance data, cleaning and reporting
 
 ## Stack
 Python • FastAPI • Pandas • scikit-learn • JavaScript • Git • Supabase
